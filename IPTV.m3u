@@ -1790,7 +1790,7 @@ http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="STSInternational.ru@SD" group-title="14 Остальные",STS International (576p)
 http://178.134.1.158:8081/CTC/index.m3u8
 #EXTINF:-1 tvg-id="STSkids.ru@SD" group-title="14 Остальные",STS kids (576p)
-http://hls127.freeott.top:8080/STS_Kids/video.m3u8
+http://stream.mcquack.net/197/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru@SD" group-title="14 Остальные",STS Love (576p)
 http://stream.mcquack.net/183/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru@SD" group-title="14 Остальные",STS Love (576p)
