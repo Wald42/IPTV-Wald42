@@ -1579,7 +1579,7 @@ https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="14 Остальные",Carousel SD (576p)
 http://stream.mcquack.net/120/index.m3u8
 #EXTINF:-1 tvg-id="Channel5International.ru@SD" group-title="14 Остальные",Channel 5 International (576p)
-http://178.134.1.158:8081/5channel/index.m3u8
+https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Channel5International.ru@SD" group-title="14 Остальные",Channel 5 International (576i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
@@ -2178,7 +2178,7 @@ http://176.118.197.101/TB3/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" group-title="14 Остальные",TNT (576p)
 http://176.118.197.101/THT/index.m3u8
 #EXTINF:-1 tvg-id="Che.ru@SD" group-title="14 Остальные",Che! (576p)
-http://176.118.197.101/Che/index.m3u8
+http://flussonic.linkintel.ru/che/index.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru@SD" group-title="14 Остальные",TNT4 (576p)
 http://176.118.197.101/TNT4/index.m3u8
 #EXTINF:-1 tvg-id="KHL.ru@SD" group-title="14 Остальные",KHL (576p)
