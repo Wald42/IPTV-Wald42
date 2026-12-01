@@ -211,7 +211,7 @@ http://stream.mcquack.net/208/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Мир Ехо
 https://kinowalk.hopto.org/mirdobro_live
 #EXTINF:-1  group-title="08 Российские каналы", 100% Любовь
-https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Приключения (2)
 http://stream.mcquack.net/198/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Открытый мир
@@ -356,7 +356,7 @@ http://stream.mcquack.net/274/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Дикая рыбалка
 http://stream.mcquack.net/275/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Охота и рыбалка (2)
-http://stream.mcquack.net/155/index.m3u8
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Охота и рыбалка (4)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Диалоги о рыбалке
@@ -540,37 +540,37 @@ https://cityeden.catcast.tv/content/41331/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", КиноФантастика
 https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Retrovision Кинопанорама
-https://lbgo.bozztv.com/07/ushba-rvisionkinopanorama/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Retrovision Movies
-https://lbgo.bozztv.com/07/ushba-rvisionmovies/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 1
-https://lbgo.bozztv.com/07/ushba82/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba82/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 6
 https://lbgo.bozztv.com/07/ushba-rfilrms-d/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
 
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png"  group-title="11 Кино и сериалы",Silk Way Cinema (1080p) [Geo-blocked]
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
@@ -619,11 +619,11 @@ https://kinowalk.hopto.org/vhs90s_live
 #EXTINF:-1  group-title="11 Кино и сериалы", Фильмоскоп
 https://kinowalk.hopto.org/filmscope_live
 #EXTINF:-1  group-title="11 Кино и сериалы", Retrovision
-https://lbgo.bozztv.com/07/ushba-rvision/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvision/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Retrovision Motor
-https://lbgo.bozztv.com/07/ushba-rvisionmotor/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Retrovision Classic
-https://lbgo.bozztv.com/07/ushba-rvisionclassic/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Viju+ Planet
 http://stream.mcquack.net/240/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.ru@HD" group-title="11 Кино и сериалы",Bollywood HD (576p)
@@ -962,11 +962,11 @@ http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1  group-title="14 Остальные", Тео-ТВ
 https://stream.teotv.ru/live/site360/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", Fashion (2)
-https://lbgo.bozztv.com/07/ushba93/index.m3u8
+https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Fashion (3)
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", World Fashion
-http://live-3.otcnet.ru/wfcrus/index.m3u8
+https://cdn.wfc.tv/cdn/stream-rus.m3u8
 #EXTINF:-1  group-title="14 Остальные", World Fashion (2)
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
 #EXTINF:-1  group-title="14 Остальные", Luxury
@@ -1165,15 +1165,15 @@ https://kinowalk.hopto.org/kirafreak_live
 http://kinowalk.hopto.org/dimpon_live
 
 #EXTINF:-1  group-title="14 Остальные", 100% Детское
-https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
 #EXTINF:-1  group-title="14 Остальные", 100% Классика
-https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv03/playlist_1.m3u8
 #EXTINF:-1  group-title="14 Остальные", 100% Мужское
-https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv02/playlist_1.m3u8
 #EXTINF:-1  group-title="14 Остальные", 100% Праздник
-https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
 #EXTINF:-1  group-title="14 Остальные", 100% Факты
-https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
 
 #EXTINF:-1  group-title="14 Остальные", МедЗдрав
 https://cityeden.catcast.tv/content/47519/index.m3u8
@@ -1189,9 +1189,9 @@ https://v2.catcast.tv/content/34114/index.m3u8
 https://v2.catcast.tv/content/34251/index.m3u8
 
 #EXTINF:-1  group-title="14 Остальные", Шоу Бенни Хилла
-https://lbgo.bozztv.com/07/ushba62/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Мистер Бин
-https://lbgo.bozztv.com/07/ushba45/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Авто 24 (2)
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 #EXTINF:-1  group-title="14 Остальные", Авто 24 (3)
@@ -1309,21 +1309,21 @@ http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 
 #EXTINF:-1  group-title="14 Остальные", Беларусь 1 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 2 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 3 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 4 | Беларусь
 http://46.56.85.151:8080/0.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 5 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 5 (2) | Беларусь
 http://stream.mcquack.net/33/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 5 (3) | Беларусь
 http://radio.tvs.by/BT5/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 24 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Беларусь 24 (2) | Беларусь
 http://ott-7.sevstar.net/belarus24/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Витебск | Беларусь
@@ -1331,7 +1331,7 @@ https://ngtrk.dc.beltelecom.by/vtv/vitebsk.stream/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Первый информационный | Беларусь
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", СТВ | Беларусь
-https://ngtrk.dc.beltelecom.by/ctv/ctv.stream/index.m3u8
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", СТВ (2) | Беларусь
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", Первый Крымский | Крым
@@ -1491,7 +1491,7 @@ https://stream.zrtk.ru/zrtk.m3u8
 #EXTINF:-1  group-title="14 Остальные", Самара ГИС (2) | Самарская область
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="14 Остальные", Санкт-Петербург (2)
-https://live-topspb-geo.cdnvideo.ru/topspb-m4f/m4f-stream/playlist.m3u8
+https://edge-ekat1.teletarget.ru/stream/msk/tvspb/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Санкт-Петербург (3)
 https://edge-ekat1.teletarget.ru/stream/msk/tvspb/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Саратов 24 (2) | Саратовская область
