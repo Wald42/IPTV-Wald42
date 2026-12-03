@@ -416,7 +416,7 @@ http://46.53.200.153:7777/play/a01i/index.m3u8
 #EXTINF:-1 tvg-id="vijuHistory.ru@SD" group-title="09 Природа и путешествия",viju History (576p)
 http://46.53.200.153:7777/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="vijuNature.ru@SD" group-title="09 Природа и путешествия",viju Nature (576p)
-http://46.53.200.153:7777/play/a01k/index.m3u8
+https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru@HD" group-title="09 Природа и путешествия",National Geographic Wild HD
 http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 tvg-id="AnimalPlanet.ru@SD" group-title="09 Природа и путешествия",Animal Planet (1080p)
@@ -585,7 +585,7 @@ http://flussonic.linkintel.ru/cinema/index.m3u8
 #EXTINF:-1 tvg-id="VelvetEuropeanMovies.ru@HD" group-title="11 Кино и сериалы",Velvet. European Movies (1080p)
 https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 #EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD" group-title="11 Кино и сериалы",viju+ Premiere HD (1080p)
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
+http://stream.mcquack.net/202/index.m3u8
 #EXTINF:-1 tvg-id="MatchPremier.ru@SD" group-title="11 Кино и сериалы",Match! Premier (480p) [Geo-blocked]
 http://192.162.64.99:5000/play/a02b/index.m3u8
 #EXTINF:-1  group-title="11 Кино и сериалы", Viju+ Sport (2)
@@ -629,11 +629,11 @@ http://stream.mcquack.net/240/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.ru@HD" group-title="11 Кино и сериалы",Bollywood HD (576p)
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusComedy.ru@HD" group-title="11 Кино и сериалы",viju+ Comedy HD (1080p)
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
+http://stream.mcquack.net/201/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD" group-title="11 Кино и сериалы",viju+ Megahit HD (1080p)
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
+http://stream.mcquack.net/200/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD" group-title="11 Кино и сериалы",viju+ Serial HD (1080p)
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
+http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 tvg-id="31Kanal.kz@SD" tvg-logo="https://31.kz/noimage.png"  group-title="12 Казахстан",31 Kanal (576p)
 http://stream.mcquack.net/388/index.m3u8
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-logo="https://i.imgur.com/Nw2R7Dq.png"  group-title="12 Казахстан",Abai TV (720p)
@@ -2256,9 +2256,9 @@ http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1 tvg-id="Rus.ru@SD" group-title="14 Остальные",Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
 #EXTINF:-1 tvg-id="TV21International.ru@SD" group-title="14 Остальные",TV 21 International (576p)
-http://46.53.200.153:7777/play/TV-21M/index.m3u8
+http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1 tvg-id="Saphire.ru@SD" group-title="14 Остальные",Saphire (1080p)
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
+http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 tvg-id="NashKinopokaz.ru@HD" group-title="14 Остальные",Nash Kinopokaz HD (576p)
 http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru@HD" group-title="14 Остальные",RTG TV HD (1080p)
@@ -2276,6 +2276,6 @@ http://46.53.200.153:7777/play/TV_1000/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" group-title="14 Остальные",viju TV1000 action (576p)
 http://46.53.200.153:7777/play/a01h/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" group-title="14 Остальные",viju TV1000 russkoe (576p)
-http://46.53.200.153:7777/play/a01g/index.m3u8
+https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Quadro.ru@4K" group-title="14 Остальные",Quadro (2160p)
 http://57.128.231.171:8080/316/index.m3u8
