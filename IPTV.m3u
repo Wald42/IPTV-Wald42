@@ -778,7 +778,7 @@ https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="13 Музыка",Muz-TV (576p)
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="RUTV.ru@SD" group-title="13 Музыка",RU.TV (576p)
-http://s7.merlive.am/RUTV/index.m3u8
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="13 Музыка",Muz-TV (576p)
 http://31.148.5.241/kanal_20/index.m3u8
 #EXTINF:-1  tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png" group-title="14 Остальные", Матч! (2)
