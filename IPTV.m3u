@@ -37,7 +37,7 @@ https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1  group-title="06 Новости", РБК (3)
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1  group-title="06 Новости", 360 Новости
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="06 Новости", 360 Новости (2)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="06 Новости", 360 Новости (3)
@@ -185,7 +185,7 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/play
 #EXTINF:-1  group-title="08 Российские каналы", CGTN Русский
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Союзный
-https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105&
 #EXTINF:-1  group-title="08 Российские каналы", Союзный (2)
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105&
 
@@ -225,7 +225,7 @@ http://radio.tvs.by/TB-3/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Мир Белогорья (2) | Белгородская область
 https://tvbelgorod.ru:90/mirbelogorya/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Арис 24 | Башкортостан
-https://serv25.vintera.tv/test/aris/playlist.m3u8
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
 #EXTINF:-1  group-title="08 Российские каналы", Арис 24 (2) | Башкортостан
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
 #EXTINF:-1  group-title="08 Российские каналы", БСТ | Башкортостан
@@ -946,7 +946,7 @@ https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
 
 #EXTINF:-1  group-title="14 Остальные", Продвижение
-http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
+https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", Продвижение (2)
 https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", Ностальгия
