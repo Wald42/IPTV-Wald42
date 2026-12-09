@@ -1567,7 +1567,7 @@ http://hls127.freeott.top:8080/Bolt/video.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" group-title="14 Остальные",BRIDGE (576p)
 http://stream.mcquack.net/318/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" group-title="14 Остальные",BRIDGE Classic (576p)
-http://stream.mcquack.net/272/index.m3u8
+https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BRIDGEDeluxe.ru@HD" group-title="14 Остальные",BRIDGE Deluxe HD (576p)
 http://stream.mcquack.net/92/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" group-title="14 Остальные",BRIDGE Hits (576p)
@@ -2006,7 +2006,7 @@ http://stream.mcquack.net/106/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" group-title="14 Остальные",Telecafe (576p)
 http://stream.mcquack.net/314/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" group-title="14 Остальные",BRIDGE Classic (576p)
-http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
+https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" group-title="14 Остальные",BRIDGE Hits (576p)
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="TNT4International.ru@SD" group-title="14 Остальные",TNT4 International (576p)
