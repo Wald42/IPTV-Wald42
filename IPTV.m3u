@@ -1009,7 +1009,7 @@ http://stream.mcquack.net/151/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Viasat Kino Comedy
 http://ukr2.ukrainske.tv/493/video.m3u8
 #EXTINF:-1  group-title="14 Остальные", Ретро
-http://176.118.197.101/Retro/index.m3u8
+https://live.antenna-tv.com/retro-kino/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Ретро (3)
 http://stream.mcquack.net/191/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Star Family
