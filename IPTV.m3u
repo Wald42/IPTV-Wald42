@@ -225,7 +225,7 @@ http://radio.tvs.by/TB-3/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Мир Белогорья (2) | Белгородская область
 https://tvbelgorod.ru:90/mirbelogorya/index.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Арис 24 | Башкортостан
-https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
+https://serv25.vintera.tv/test/aris/playlist.m3u8
 #EXTINF:-1  group-title="08 Российские каналы", Арис 24 (2) | Башкортостан
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
 #EXTINF:-1  group-title="08 Российские каналы", БСТ | Башкортостан
@@ -901,7 +901,7 @@ http://stream.mcquack.net/220/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Смайл (2)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Cartoon Network
-https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468&scheme=https
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468
 #EXTINF:-1  group-title="14 Остальные", Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1  group-title="14 Остальные", Шаян (2)
@@ -956,7 +956,7 @@ https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Перец
 http://stream.mcquack.net/121/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", TLC
-https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954
 #EXTINF:-1  group-title="14 Остальные", Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1  group-title="14 Остальные", Тео-ТВ
@@ -976,7 +976,7 @@ https://v4.proofix.ru/7tv-live/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Толк (2)
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1  group-title="14 Остальные", RuTube
-https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942&scheme=https
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942
 #EXTINF:-1  group-title="14 Остальные", Инсайт (2)
 http://stream.mcquack.net/361/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Gagsnetwork
@@ -1051,7 +1051,7 @@ http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Арт
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Тайна
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490
 #EXTINF:-1  group-title="14 Остальные", KinoLiving
 http://stream.mcquack.net/445/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Fresh Fantastic
