@@ -340,7 +340,7 @@ https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1  tvg-id="discovery-channel" tvg-logo="https://ngrch.github.io/iptv/logos/discovery.png" group-title="09 Природа и путешествия", Discovery (2)
 http://stream.mcquack.net/177/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Investigation Discovery
-http://stream.mcquack.net/205/index.m3u8
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=s8mTdm-bXe_EPanpgFwHIA&e=2097192831
 #EXTINF:-1  group-title="09 Природа и путешествия", National Geographic (2)
 http://stream.mcquack.net/116/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", National Geographic Wild (2)
@@ -368,7 +368,7 @@ http://stream.mcquack.net/206/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Travel+Adventure (2)
 http://77.232.131.211/TravelAdventureHD/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Travel Channel
-http://stream.mcquack.net/231/index.m3u8
+https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=mV0hdukRYCk66QY3QP9aXw&e=2097192830
 #EXTINF:-1  group-title="09 Природа и путешествия", Travel XP
 http://stream.mcquack.net/451/index.m3u8
 #EXTINF:-1  group-title="09 Природа и путешествия", Animal Planet (2)
