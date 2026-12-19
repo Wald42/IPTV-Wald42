@@ -1239,7 +1239,7 @@ http://89.33.29.115:8080/Muzhskoy/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", One Planet
 http://stream.mcquack.net/448/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Конгресс
-http://live-3.otcnet.ru/congresstv/index.m3u8
+https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", Конгресс (2)
 https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
 #EXTINF:-1  group-title="14 Остальные", 365 дней
