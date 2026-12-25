@@ -104,7 +104,7 @@ http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" group-title="07 НТВ",NTV (576p)
 http://176.118.197.101/NTV/index.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" group-title="07 НТВ",NTV (576p)
-http://31.148.5.241/kanal_4/index.m3u8
+http://176.118.197.101/NTV/index.m3u8
 #EXTINF:-1 tvg-id="ChannelOneEurasia.kz@SD" tvg-logo="https://i.imgur.com/vm5sJHP.png"  group-title="08 Российские каналы",Channel One Eurasia (576p)
 https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Jambyl.kz@SD" tvg-logo="https://i.imgur.com/X7N3JK4.png"  group-title="08 Российские каналы",Jambyl (360p) [Not 24/7]
@@ -1557,7 +1557,7 @@ https://stream.afontovo.ru/hd.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="14 Остальные",Ani (576p)
 http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="14 Остальные",Ani (576p)
-http://stream.mcquack.net/306/index.m3u8
+http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="Balabol.ru@SD" group-title="14 Остальные",Balabol (1080p)
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="BoksTV.ru@SD" group-title="14 Остальные",Boks TV (576p)
@@ -1659,7 +1659,7 @@ http://hls127.freeott.top:8080/Kuhnya_TV/video.m3u8
 #EXTINF:-1 tvg-id="KulinarTV.ru@SD" group-title="14 Остальные",Kulinar TV (576p)
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="KVNTV.ru@SD" group-title="14 Остальные",KVN TV (576p)
-http://178.124.179.122:8080/KVN-TV/index.m3u8
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="LawTV.ru@SD" group-title="14 Остальные",Law TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/406/index.m3u8
@@ -1782,7 +1782,7 @@ https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
 #EXTINF:-1 tvg-id="Soyuzny.ru@SD" group-title="14 Остальные",Soyuzny (480p)
 http://178.124.179.122:8080/TRO/index.m3u8
 #EXTINF:-1 tvg-id="Spas.ru@SD" group-title="14 Остальные",Spas (576p)
-http://hls127.freeott.top:8080/Spas/video.m3u8
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-id="Spas.ru@SD" group-title="14 Остальные",Spas (576p)
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-id="STS.ru@SD" group-title="14 Остальные",STS (576p)
@@ -1830,7 +1830,7 @@ http://hls127.freeott.top:8080/Tv_Center/video.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" group-title="14 Остальные",TV Centr SD (576p)
 http://185.71.81.6:8080/10/index.m3u8
 #EXTINF:-1 tvg-id="TV3.ru@Belarus" group-title="14 Остальные",TV-3 (576p)
-http://178.124.179.122:8080/TB-3/index.m3u8
+http://176.118.197.101/TB3/index.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" group-title="14 Остальные",U (576p)
 http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" group-title="14 Остальные",U (576p)
@@ -1968,11 +1968,11 @@ http://flussonic.linkintel.ru/ren_tv/index.m3u8
 #EXTINF:-1 tvg-id="Friday.ru@SD" group-title="14 Остальные",Friday! (576p)
 http://flussonic.linkintel.ru/Pyatnica/index.m3u8
 #EXTINF:-1 tvg-id="TV3.ru@SD" group-title="14 Остальные",TV-3 (576p)
-http://flussonic.linkintel.ru/tv-3/index.m3u8
+http://176.118.197.101/TB3/index.m3u8
 #EXTINF:-1 tvg-id="Mult.ru@SD" group-title="14 Остальные",Mult (576p)
 http://flussonic.linkintel.ru/Mult/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="14 Остальные",Ani (576p)
-http://flussonic.linkintel.ru/Ani/index.m3u8
+http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" group-title="14 Остальные",TNT (576p)
 http://flussonic.linkintel.ru/tnt/index.m3u8
 #EXTINF:-1 tvg-id="STS.ru@SD" group-title="14 Остальные",STS (576p)
@@ -1988,21 +1988,21 @@ http://flussonic.linkintel.ru/zvezda/index.m3u8
 #EXTINF:-1 tvg-id="OTR.ru@SD" group-title="14 Остальные",OTR (576p)
 http://flussonic.linkintel.ru/otr/index.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru@SD" group-title="14 Остальные",TNT4 (576p)
-http://flussonic.linkintel.ru/tnt4/index.m3u8
+http://176.118.197.101/TNT4/index.m3u8
 #EXTINF:-1 tvg-id="AmediaHit.ru@SD" group-title="14 Остальные",Amedia Hit (576p)
 http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru@SD" group-title="14 Остальные",Kino TV (576p)
-http://flussonic.linkintel.ru/kino-tv/index.m3u8
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="GulliGirl.ru@SD" group-title="14 Остальные",Gulli Girl (576p)
-http://flussonic.linkintel.ru/gulli_girl/index.m3u8
+https://live-3.otcnet.ru/GulliGirl/index.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru@SD" group-title="14 Остальные",TiJi (576p)
-http://flussonic.linkintel.ru/tiji/index.m3u8
+https://live-3.otcnet.ru/Tiji/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru@4K" group-title="14 Остальные",Match! Ultra (576p)
 http://flussonic.linkintel.ru/match/index.m3u8
 #EXTINF:-1 tvg-id="Mama.ru@SD" group-title="14 Остальные",Mama (576p)
 http://flussonic.linkintel.ru/mama/index.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru@SD" group-title="14 Остальные",TNT4 (576p)
-http://stream.mcquack.net/106/index.m3u8
+http://176.118.197.101/TNT4/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" group-title="14 Остальные",Telecafe (576p)
 http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" group-title="14 Остальные",BRIDGE Classic (576p)
@@ -2238,13 +2238,13 @@ http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru@SD" group-title="14 Остальные",REN TV (576p)
 http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 tvg-id="Spas.ru@SD" group-title="14 Остальные",Spas (576p)
-http://31.148.5.241/kanal_12/index.m3u8
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-id="STS.ru@SD" group-title="14 Остальные",STS (576p)
 http://31.148.5.241/kanal_13/index.m3u8
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" group-title="14 Остальные",Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
 #EXTINF:-1 tvg-id="TV3.ru@SD" group-title="14 Остальные",TV-3 (576p)
-http://31.148.5.241/kanal_15/index.m3u8
+http://176.118.197.101/TB3/index.m3u8
 #EXTINF:-1 tvg-id="Friday.ru@SD" group-title="14 Остальные",Friday! (576p)
 http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@SD" group-title="14 Остальные",Zvezda (576p)
